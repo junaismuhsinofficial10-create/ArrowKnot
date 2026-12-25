@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: unzip -o ArrowKnot-android.zip
+      - run: unzip -o 'ArrowKnot-android*.zip'
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
